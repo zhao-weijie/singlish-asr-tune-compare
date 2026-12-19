@@ -1,0 +1,46 @@
+[project]
+name = "singlish-asr-arena"
+version = "0.1.0"
+description = "Singlish ASR adaptation tooling and public demo"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "fastapi==0.168.3",
+  "uvicorn==0.58.0",
+  "python-multipart==0.0.37",
+  "numpy==2.3.5",
+  "soundfile==0.14.0",
+]
+
+[project.optional-dependencies]
+inference = [
+  "torch==2.14.1; sys_platform == 'linux' or sys_platform == 'win32'",
+  "transformers==5.27.1",
+  "accelerate==1.16.0",
+]
+
+[dependency-groups]
+dev = ["pytest==9.2.0", "httpx==0.29.0"]
+assets = [
+  "huggingface-hub[hf_xet]==2.8.0",
+  "numpy==2.3.5",
+  "pyarrow==26.0.1",
+  "safetensors==0.8.0",
+  "soundfile==0.14.0",
+]
+orchestration = [
+    "daytona>=2,<3",
+]
+
+[tool.uv]
+package = false
+default-groups = ["dev", "assets", "orchestration"]
+cache-dir = ".cache/uv"
+environments = ["sys_platform == 'linux' or sys_platform == 'win32'"]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
