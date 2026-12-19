@@ -1,0 +1,8 @@
+{
+  "status": "pending",
+  "model_id": "singlish-champion-pending",
+  "label": "Singlish fine-tune",
+  "checkpoint_path": "artifacts/champion",
+  "model_revision": "REPLACE_WITH_IMMUTABLE_TRAINING_RUN_OR_CHECKPOINT_DIGEST",
+  "notes": "Set status to ready only after promoting the selected local Whisper/Moonshine checkpoint. This file does not represent a trained winner."
+}

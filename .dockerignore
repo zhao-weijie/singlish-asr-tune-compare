@@ -1,0 +1,13 @@
+**/node_modules
+**/dist
+.git
+.venv
+.cache
+.arena-private
+artifacts
+data
+.env*
+config/champion.json
+__pycache__
+**/__pycache__
+.pytest_cache
