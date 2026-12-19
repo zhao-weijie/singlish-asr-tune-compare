@@ -1,0 +1,111 @@
+{
+  "models": [
+    {
+      "repo_id": "openai/whisper-tiny",
+      "revision": "169d4a4341b33bc18d8881c4b69c2e104e1cc0af",
+      "directory": "artifacts/models/whisper-tiny",
+      "files": [
+        ".gitattributes",
+        "README.md",
+        "added_tokens.json",
+        "config.json",
+        "generation_config.json",
+        "merges.txt",
+        "model.safetensors",
+        "normalizer.json",
+        "preprocessor_config.json",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "vocab.json"
+      ],
+      "bytes": 155455649
+    },
+    {
+      "repo_id": "openai/whisper-tiny.en",
+      "revision": "87c7102498dcde7456f24cfd30239ca606ed9063",
+      "directory": "artifacts/models/whisper-tiny.en",
+      "files": [
+        ".gitattributes",
+        "README.md",
+        "added_tokens.json",
+        "config.json",
+        "generation_config.json",
+        "merges.txt",
+        "model.safetensors",
+        "normalizer.json",
+        "preprocessor_config.json",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "vocab.json"
+      ],
+      "bytes": 155015041
+    },
+    {
+      "repo_id": "moonshine-ai/moonshine-tiny",
+      "revision": "390624ed33d594443aa4aa221f5b9f283b545b5a",
+      "directory": "artifacts/models/moonshine-tiny",
+      "files": [
+        ".gitattributes",
+        "README.md",
+        "config.json",
+        "generation_config.json",
+        "model.safetensors",
+        "preprocessor_config.json",
+        "tokenizer.json"
+      ],
+      "bytes": 110385501
+    },
+    {
+      "repo_id": "nvidia/stt_en_citrinet_256_ls",
+      "revision": "c7cdacff0262bbb2a17771d20ec9f9f3b5cff6ed",
+      "directory": "artifacts/models/citrinet-256",
+      "files": [
+        ".gitattributes",
+        "README.md",
+        "stt_en_citrinet_256_ls.nemo"
+      ],
+      "bytes": 36701086
+    },
+    {
+      "repo_id": "knoveleng/polyglot-lion-0.6b-v1.5",
+      "revision": "f7a269860ddc7bc6d8c3364da87024bf99394601",
+      "directory": "artifacts/models/polyglot-lion",
+      "files": [
+        ".gitattributes",
+        "README.md",
+        "added_tokens.json",
+        "chat_template.json",
+        "config.json",
+        "generation_config.json",
+        "merges.txt",
+        "model.safetensors",
+        "preprocessor_config.json",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "vocab.json"
+      ],
+      "bytes": 1580835183
+    },
+    {
+      "repo_id": "Qwen/Qwen3-ASR-0.6B-hf",
+      "revision": "7f1569a48a89f3e3f4dc3a5c9d28bddd903bc76c",
+      "directory": "artifacts/models/qwen3-asr-0.6b-hf",
+      "files": [
+        ".gitattributes",
+        "README.md",
+        "chat_template.jinja",
+        "config.json",
+        "generation_config.json",
+        "model.safetensors",
+        "processor_config.json",
+        "tokenizer.json",
+        "tokenizer_config.json"
+      ],
+      "bytes": 1576381331
+    }
+  ],
+  "note": "Model assets only; training/evaluation data are staged separately by controller."
+}

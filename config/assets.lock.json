@@ -1,0 +1,1471 @@
+{
+  "schema_version": 1,
+  "repositories": [
+    {
+      "repo_type": "model",
+      "repo_id": "openai/whisper-tiny",
+      "revision": "169d4a4341b33bc18d8881c4b69c2e104e1cc0af",
+      "destination": "artifacts/models/whisper-tiny",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 1438,
+          "sha256": null,
+          "git_blob_sha1": "3476589a58942b0e9ef94ae0efb29355707f95bb"
+        },
+        {
+          "path": "README.md",
+          "bytes": 19787,
+          "sha256": null,
+          "git_blob_sha1": "0ebbf1f524ea117e0fd826f593cde4be3897f70f"
+        },
+        {
+          "path": "added_tokens.json",
+          "bytes": 34604,
+          "sha256": null,
+          "git_blob_sha1": "e3d256c988462aa153dcabe2aa38b8e9b436c06f"
+        },
+        {
+          "path": "config.json",
+          "bytes": 1983,
+          "sha256": null,
+          "git_blob_sha1": "417aa9de49a132dd3eb6a56d3be2718b15f08917"
+        },
+        {
+          "path": "flax_model.msgpack",
+          "bytes": 151048591,
+          "sha256": "a695f537d9f018eb43a9eb05bc22f4524351061bbf2890b2c01ac9b51b43ff4e",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "generation_config.json",
+          "bytes": 3747,
+          "sha256": null,
+          "git_blob_sha1": "4b26dd66b8f7bca37d851d259fdc118315cacc62"
+        },
+        {
+          "path": "merges.txt",
+          "bytes": 493869,
+          "sha256": null,
+          "git_blob_sha1": "6038932a2a1f09a66991b1c2adae0d14066fa29e"
+        },
+        {
+          "path": "model.safetensors",
+          "bytes": 151061672,
+          "sha256": "7ebd0e69e78190ffe1438491fa05cc1f5c1aa3a4c4db3bc1723adbb551ea2395",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "normalizer.json",
+          "bytes": 52666,
+          "sha256": null,
+          "git_blob_sha1": "dd6ae819ad738ac1a546e9f9282ef325c33b9ea0"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "bytes": 184990,
+          "sha256": null,
+          "git_blob_sha1": "c2048dfa9fd94a052e62e908d2c4dfb18534b4d2"
+        },
+        {
+          "path": "pytorch_model.bin",
+          "bytes": 151095027,
+          "sha256": "9607f98a2b22d9e229ae43c52ecea79dcede9e0c5cfae67e8da6eda86d8aac1d",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "special_tokens_map.json",
+          "bytes": 2194,
+          "sha256": null,
+          "git_blob_sha1": "bf69932dca4b3719b59fdd8f6cc1978109509f6c"
+        },
+        {
+          "path": "tf_model.h5",
+          "bytes": 151253960,
+          "sha256": "4144af98f9f31730fd565591248e046f56a6adbe1461d7306339769e09ec8ed0",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "tokenizer.json",
+          "bytes": 2480466,
+          "sha256": null,
+          "git_blob_sha1": "1e95340ff836fad1b5932e800fb7b8c5e6d78a74"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "bytes": 282683,
+          "sha256": null,
+          "git_blob_sha1": "d13b786c04765fb1a06492b53587752cd67665ea"
+        },
+        {
+          "path": "vocab.json",
+          "bytes": 835550,
+          "sha256": null,
+          "git_blob_sha1": "d7016e21da8776c8a9d577d0f559600f09a240eb"
+        }
+      ]
+    },
+    {
+      "repo_type": "model",
+      "repo_id": "openai/whisper-tiny.en",
+      "revision": "87c7102498dcde7456f24cfd30239ca606ed9063",
+      "destination": "artifacts/models/whisper-tiny.en",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 1438,
+          "sha256": null,
+          "git_blob_sha1": "3476589a58942b0e9ef94ae0efb29355707f95bb"
+        },
+        {
+          "path": "README.md",
+          "bytes": 14861,
+          "sha256": null,
+          "git_blob_sha1": "2c16aa1960e7364fb763e2e7f61f617909e9cee0"
+        },
+        {
+          "path": "added_tokens.json",
+          "bytes": 34604,
+          "sha256": null,
+          "git_blob_sha1": "0b661e7eeafa60f4366f802cc18d99a08574861c"
+        },
+        {
+          "path": "config.json",
+          "bytes": 1937,
+          "sha256": null,
+          "git_blob_sha1": "31c9f364d610705cd391e465d49df5f8e77fd868"
+        },
+        {
+          "path": "flax_model.msgpack",
+          "bytes": 151047055,
+          "sha256": "d0c9b1bfca788c75ea8e557b809b0829341ef835efd9b4ffefbd326b09b7eda2",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "generation_config.json",
+          "bytes": 1621,
+          "sha256": null,
+          "git_blob_sha1": "974cd4239d99b2a5e21151e9d5023f073bbfc4d6"
+        },
+        {
+          "path": "merges.txt",
+          "bytes": 456318,
+          "sha256": null,
+          "git_blob_sha1": "226b0752cac7789c48f0cb3ec53eda48b7be36cc"
+        },
+        {
+          "path": "model.safetensors",
+          "bytes": 151060136,
+          "sha256": "db59695928ded6043adaef491a53ef4e12da9611184d77c53baa691a60b958ad",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "normalizer.json",
+          "bytes": 52666,
+          "sha256": null,
+          "git_blob_sha1": "dd6ae819ad738ac1a546e9f9282ef325c33b9ea0"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "bytes": 184990,
+          "sha256": null,
+          "git_blob_sha1": "c2048dfa9fd94a052e62e908d2c4dfb18534b4d2"
+        },
+        {
+          "path": "pytorch_model.bin",
+          "bytes": 151093491,
+          "sha256": "8548de43c352b2c4f327aacbd8291c893d788a7d6ba0a2ec0ef35c09e51dce8a",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "special_tokens_map.json",
+          "bytes": 1830,
+          "sha256": null,
+          "git_blob_sha1": "7e6b5b4f006274b7085b597005a9ad73c639eb80"
+        },
+        {
+          "path": "tf_model.h5",
+          "bytes": 151252424,
+          "sha256": "5205c7a053754888cd2d7c413fb555b938a6a92aa1057c89b9d7231641cceb69",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "tokenizer.json",
+          "bytes": 2405679,
+          "sha256": null,
+          "git_blob_sha1": "b5bd266de2f9b9a68efe13fb48ac6830ca71c0bb"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "bytes": 805,
+          "sha256": null,
+          "git_blob_sha1": "6b53d4f2b480c9267ffc419c7628159d25f3072a"
+        },
+        {
+          "path": "vocab.json",
+          "bytes": 798156,
+          "sha256": null,
+          "git_blob_sha1": "84ef7fb594b5c0979e48bdeddb60a0adef33df0b"
+        }
+      ]
+    },
+    {
+      "repo_type": "model",
+      "repo_id": "moonshine-ai/moonshine-tiny",
+      "revision": "390624ed33d594443aa4aa221f5b9f283b545b5a",
+      "destination": "artifacts/models/moonshine-tiny",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 1519,
+          "sha256": null,
+          "git_blob_sha1": "a6344aac8c09253b3b630fb776ae94478aa0275b"
+        },
+        {
+          "path": "README.md",
+          "bytes": 7959,
+          "sha256": null,
+          "git_blob_sha1": "644ac0e2413a6fe2e7c81bd7be0aab15d28c00b8"
+        },
+        {
+          "path": "config.json",
+          "bytes": 897,
+          "sha256": null,
+          "git_blob_sha1": "fd54338afb909fd6e6779d264debc0c739a1228b"
+        },
+        {
+          "path": "generation_config.json",
+          "bytes": 189,
+          "sha256": null,
+          "git_blob_sha1": "715863a990c1bc16a34f5443b9f001d9b26df815"
+        },
+        {
+          "path": "model.safetensors",
+          "bytes": 108389192,
+          "sha256": "867cd2215804859c55aa972d740bd5002be149b4e7526328c895d2408848c736",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "preprocessor_config.json",
+          "bytes": 215,
+          "sha256": null,
+          "git_blob_sha1": "10f6def8c83d70a2b087a567dcf523b75152a80b"
+        },
+        {
+          "path": "tokenizer.json",
+          "bytes": 1985530,
+          "sha256": null,
+          "git_blob_sha1": "62eefa35d34fc93b41abdd355b6ed96823fed265"
+        }
+      ]
+    },
+    {
+      "repo_type": "model",
+      "repo_id": "nvidia/stt_en_citrinet_256_ls",
+      "revision": "c7cdacff0262bbb2a17771d20ec9f9f3b5cff6ed",
+      "destination": "artifacts/models/citrinet-256",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 1237,
+          "sha256": null,
+          "git_blob_sha1": "7a3501c705c691628fe2ed891fed2d8b80dcf006"
+        },
+        {
+          "path": "README.md",
+          "bytes": 6633,
+          "sha256": null,
+          "git_blob_sha1": "4624830ba4820a712502164c5ef3ed0c0c295af6"
+        },
+        {
+          "path": "stt_en_citrinet_256_ls.nemo",
+          "bytes": 36693216,
+          "sha256": "a00c8fb75a2bcc37271275293bce950863e4e069d43f6cf193d42fcf605aa21c",
+          "git_blob_sha1": null
+        }
+      ]
+    },
+    {
+      "repo_type": "model",
+      "repo_id": "knoveleng/polyglot-lion-0.6b-v1.5",
+      "revision": "f7a269860ddc7bc6d8c3364da87024bf99394601",
+      "destination": "artifacts/models/polyglot-lion",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 1570,
+          "sha256": null,
+          "git_blob_sha1": "52373fe24473b1aa44333d318f578ae6bf04b49b"
+        },
+        {
+          "path": "README.md",
+          "bytes": 6510,
+          "sha256": null,
+          "git_blob_sha1": "b425c81f13a4e4d026e135dda8d7acd317077a21"
+        },
+        {
+          "path": "added_tokens.json",
+          "bytes": 1566,
+          "sha256": null,
+          "git_blob_sha1": "0392e6cfed1ceb0679ecad2450fbacc40dfca138"
+        },
+        {
+          "path": "chat_template.json",
+          "bytes": 1161,
+          "sha256": null,
+          "git_blob_sha1": "c44736493efd71ec96218cc626904698cdb13235"
+        },
+        {
+          "path": "config.json",
+          "bytes": 5871,
+          "sha256": null,
+          "git_blob_sha1": "3ac09b79a476d9b58f86595b5ec999ba24a1e19b"
+        },
+        {
+          "path": "generation_config.json",
+          "bytes": 131,
+          "sha256": null,
+          "git_blob_sha1": "30ddad18a06bd441f24aadc90f03ea903bb50b57"
+        },
+        {
+          "path": "merges.txt",
+          "bytes": 1671853,
+          "sha256": null,
+          "git_blob_sha1": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7"
+        },
+        {
+          "path": "model.safetensors",
+          "bytes": 1564926456,
+          "sha256": "ca9dd9a9021dbc51f054ef7322a38f1b38a1740943c7e27c6e1acf412bbd0b9a",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "preprocessor_config.json",
+          "bytes": 330,
+          "sha256": null,
+          "git_blob_sha1": "8f7f07346466d5d494ec0d4969d1c3d0190eed72"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "bytes": 1008,
+          "sha256": null,
+          "git_blob_sha1": "fca9909b535ff91b68474e5ee7258e1574e60d1e"
+        },
+        {
+          "path": "tokenizer.json",
+          "bytes": 11429377,
+          "sha256": "bd2a97b55c8f7f9c328c73ee9b9178771037e9f566dfca8e238a063d41cbac92",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "tokenizer_config.json",
+          "bytes": 12517,
+          "sha256": null,
+          "git_blob_sha1": "8a1c2ab6e5e14db2c87839d654915c0d77d41fdb"
+        },
+        {
+          "path": "training_args.bin",
+          "bytes": 5905,
+          "sha256": "7d9a57a71616233b3431c2551c25cc49ad11b5f8fe0fb295bbc0a9fde0cabc45",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "vocab.json",
+          "bytes": 2776833,
+          "sha256": null,
+          "git_blob_sha1": "4783fe10ac3adce15ac8f358ef5462739852c569"
+        }
+      ]
+    },
+    {
+      "repo_type": "dataset",
+      "repo_id": "MERaLiON/Multitask-National-Speech-Corpus-v1",
+      "revision": "d169debbce4a2dc07f7293360d3eed33c06793b9",
+      "destination": "data/raw/meralion",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 2461,
+          "sha256": null,
+          "git_blob_sha1": "1ef325f1b111266a6b26e0196871bd78baa8c2f3"
+        },
+        {
+          "path": "ASR-PART3-Train/train-00000-of-00171.parquet",
+          "bytes": 487300575,
+          "sha256": "a4b5b6fcc613484434be51d721d92ac98f87ca8498748098812931b480e09440",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00001-of-00171.parquet",
+          "bytes": 488990040,
+          "sha256": "b170eceefb222696d69eac94b56e75fd07fe4fc41dd2afa06488337385ef5720",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00002-of-00171.parquet",
+          "bytes": 490678947,
+          "sha256": "e8dcb1d76375215ead33ffc8e76cb26f6dfe19a28020a92c7707a264b9b9981a",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00003-of-00171.parquet",
+          "bytes": 492742358,
+          "sha256": "6b9a9a00dea3fcf3b78cb6e847ad7e5f1566e470c6cc6e9dfa9d84f78baa3f80",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00004-of-00171.parquet",
+          "bytes": 489884951,
+          "sha256": "086e976af364dc93484d0fb6100b442ba1988a572147a0335f431733fb60e15c",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00005-of-00171.parquet",
+          "bytes": 488949153,
+          "sha256": "d1200af8710399f5a5edb1b3efa76686bdf3ef31d9664c78c983832f9b1d6cc8",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00006-of-00171.parquet",
+          "bytes": 489348041,
+          "sha256": "c472276c3bf9ef16ac2464b7dd9d532a29496f8d08b05ffbca3a69f10249264e",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00007-of-00171.parquet",
+          "bytes": 489675566,
+          "sha256": "3afec7ad0971f98fa70c87136687f41541d91e3f052cbc2533f4ee6ad3b04188",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00008-of-00171.parquet",
+          "bytes": 489209463,
+          "sha256": "e33d9a1eaf3efdd2d65bbb2212bf30f4e4c70bf5c9eab5a4588781736f605a1c",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00009-of-00171.parquet",
+          "bytes": 490367207,
+          "sha256": "50c3bee5664464439bebcf32856a1eb4625c35dc9a4d311be9bbf4424dd0933a",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00010-of-00171.parquet",
+          "bytes": 489574101,
+          "sha256": "599af8097427622f1d9e1637e9a22324172a980d290751e7850b2c08f771d6f7",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00011-of-00171.parquet",
+          "bytes": 486871224,
+          "sha256": "dfaba45e517bf774d73cf5bfbb42af85ee1e6ba7fe837e53eeb3c3e57c1fa2dc",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00012-of-00171.parquet",
+          "bytes": 489134733,
+          "sha256": "20df62eb4ce5f333f7dfb24daed27bfabcaa17eb1fe094e11389b435791e1e5e",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00013-of-00171.parquet",
+          "bytes": 487709510,
+          "sha256": "284087ac3d15c63c6ed796625606ff44f4e7c57a345a08659545b7e82eb1331f",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00014-of-00171.parquet",
+          "bytes": 489337906,
+          "sha256": "415df5d898a23a85a6c5b551929f334efb0f5074876a695969a3921d4b2f9dda",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00015-of-00171.parquet",
+          "bytes": 488010045,
+          "sha256": "ffdc7ade7e2368c66abea9244d5e1506217188cd7fba63dda1551830add33f02",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00016-of-00171.parquet",
+          "bytes": 490368255,
+          "sha256": "ca908f9dba2020f174f5bbb53c22483b1c01cadfa4cf6c80c625968bdcd6363f",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00017-of-00171.parquet",
+          "bytes": 488372142,
+          "sha256": "daf471795d1a7e9b8a65343c310513d56b10180a564cbafbea8510ba1593a577",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00018-of-00171.parquet",
+          "bytes": 492350828,
+          "sha256": "d7a85d4ca602bca6fe9bb6c41ca796d5c9b6f13a09363371c447f11a00084e3b",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00019-of-00171.parquet",
+          "bytes": 489697298,
+          "sha256": "2054e68858fd3823b2719068b18285e412e5fbbe6223441c96925875c67b8caa",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00020-of-00171.parquet",
+          "bytes": 488162225,
+          "sha256": "76245658d31531199ffe695215943a2fdb56631ab3d26ea448f2905a51d754c6",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00021-of-00171.parquet",
+          "bytes": 488542030,
+          "sha256": "18d2bf0cb5f2cc367b17ba65df8703526354e85093bf3df15a25ed256b39af31",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00022-of-00171.parquet",
+          "bytes": 489718106,
+          "sha256": "8c0fa9a0475809e7d01def09f8b174a9b2a7c7a33767ef521065486e35c9dec9",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00023-of-00171.parquet",
+          "bytes": 489187162,
+          "sha256": "3532ed80ef4d02228695d43c254ab37575420dce23ec272eca43d04af36062f9",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00024-of-00171.parquet",
+          "bytes": 488672670,
+          "sha256": "5380c614db6186a7d621062f20f82837c5c8aefc5c3b0996af69fb41ca32d7b3",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00025-of-00171.parquet",
+          "bytes": 489914502,
+          "sha256": "e260fc6cc97689ee1cdadc3d6dbdebe053d3219c7379a0e8e27d963c998eee19",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00026-of-00171.parquet",
+          "bytes": 489525710,
+          "sha256": "e0402c544df8a1ead8abff471f8abd9dc358e300e0a3dd435e0a3c3bee2e2df8",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00027-of-00171.parquet",
+          "bytes": 486570437,
+          "sha256": "b824ca38778063fb9c6d2cc02929580ca2d8ef6ab5588c829715976b62798223",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00028-of-00171.parquet",
+          "bytes": 489065173,
+          "sha256": "6e603f0395060883d6ab671fb87495b12f735c2316cdfd7bd8a39e96c39922e6",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00029-of-00171.parquet",
+          "bytes": 488017996,
+          "sha256": "68bad03c648139a3270288bd88577ea724634877439ec5c8cfc3667eb5de6c62",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00030-of-00171.parquet",
+          "bytes": 489515013,
+          "sha256": "0ee19d77a1f8ea5537a09368aa702ab497e36d85a3dbf4c1e29152fcaeb50c9b",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00031-of-00171.parquet",
+          "bytes": 489745052,
+          "sha256": "94892aafe1f90cffbae5becf0524adc5db89a1c83c79203dda95b505002725ea",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00032-of-00171.parquet",
+          "bytes": 490073349,
+          "sha256": "f820d0f7efa2bd52ced58864c2ea3270a587c072b318922254110d40193d73fe",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00033-of-00171.parquet",
+          "bytes": 489390097,
+          "sha256": "c8be517431c3c435f44c1054b6496ada5fa6631a8ad44f08b996655bb89bf08b",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00034-of-00171.parquet",
+          "bytes": 491429253,
+          "sha256": "5cb96d0be8c7b07f45c5843ed2eeba258b8b5704e2c424b3cc338c41a966f327",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00035-of-00171.parquet",
+          "bytes": 487203245,
+          "sha256": "e56a195732e5335280ec3c67922bc2a894197e4482e8571775ba8d4703130131",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00036-of-00171.parquet",
+          "bytes": 488973503,
+          "sha256": "1abf6508749a784b6f9e9a21fe566c04c93e1a1f8d84b04a112d4fd9aea16067",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00037-of-00171.parquet",
+          "bytes": 490515564,
+          "sha256": "fae33914da4530d42fab7b539baa0a053bf78040be3bc5ea313dd86654bc26d4",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00038-of-00171.parquet",
+          "bytes": 489464870,
+          "sha256": "c2fad5552249bc6b23f1a35cd15c4b1ab1564610c6dc8228fd0f552c77918948",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00039-of-00171.parquet",
+          "bytes": 489641036,
+          "sha256": "314e26c7c781fd4e2f35d210324e1a83de54976f9b14941428ce27b5e35c95a1",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00040-of-00171.parquet",
+          "bytes": 488152477,
+          "sha256": "9edbe5e3bb119a1aad4ee34f971283cfb52e4a2a98c448e1ed96c0d0d3d5dbce",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00041-of-00171.parquet",
+          "bytes": 488765513,
+          "sha256": "5bbc32f551ca2a1f54449e0b7741fa5ba9b8c198754daee048b9b16941560a7d",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00042-of-00171.parquet",
+          "bytes": 488133602,
+          "sha256": "36e93685264b5bf5a4db228be8280cc9ae8af32c75a9c253ed5a58c216fbd43b",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00043-of-00171.parquet",
+          "bytes": 489687737,
+          "sha256": "3d14c7c97c88dc79b86fa7f3aaccab2a5b8237b0bca357979f291d2f55522282",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00044-of-00171.parquet",
+          "bytes": 486354113,
+          "sha256": "765412fc2995184cb3bece1a5633b743cce5334b66609bc8492684636fc4bc26",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00045-of-00171.parquet",
+          "bytes": 485827861,
+          "sha256": "b051723a5647ce8e3121ee53d76a578b16f1451f6ab96634e049c69ae66d621f",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00046-of-00171.parquet",
+          "bytes": 490419965,
+          "sha256": "89ee7e02859f64f563e1cbf85a555d1b5282a47f53611141f2cf602e5f50bcd4",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00047-of-00171.parquet",
+          "bytes": 490884559,
+          "sha256": "0b7f2db1e7ac0667143bbbf07e09731dcaa224d1a3281218df060d2874b58320",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00048-of-00171.parquet",
+          "bytes": 488805274,
+          "sha256": "2ce1fcdfa0e1901c526b3188253be36ceaa206d8fc81d38fe5350dc068096082",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00049-of-00171.parquet",
+          "bytes": 488697764,
+          "sha256": "d5ee15a36d1ebb1999a1de7f7022fc8863b38287508a776daedd806450c1b6d5",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00050-of-00171.parquet",
+          "bytes": 489224096,
+          "sha256": "0def9c82cc8924c643d3d29b5a3ec5f99504dcb502210396ef3c3779f5d65ee5",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00051-of-00171.parquet",
+          "bytes": 490271822,
+          "sha256": "cf88420bd649524b85b8a1a1776ad131a8ea8c6d89a3656d24c17362b2fe71cb",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00052-of-00171.parquet",
+          "bytes": 486208490,
+          "sha256": "019bb01d75469d4b2e1d22e146f9a76f90c11949fbc753f42b8f5ce062953a1a",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00053-of-00171.parquet",
+          "bytes": 490356492,
+          "sha256": "9c06e80a7c62d079c4fd8d60d0c4c5eb2d888584c2c2af5b5904c697b339d416",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00054-of-00171.parquet",
+          "bytes": 487620386,
+          "sha256": "238d613ef4c9da75a9b799734797e287a3dcc0adfb333f381237cc86b38ba188",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00055-of-00171.parquet",
+          "bytes": 488610458,
+          "sha256": "d5c8ee04737da58b3eaa8eb607a355bfd8452a05f70918becce32049f15b802b",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00056-of-00171.parquet",
+          "bytes": 485454128,
+          "sha256": "5ac592a82801e6fbf31ed5d88a4c69c5e0e233266bb5de2c7c95798924de036e",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00057-of-00171.parquet",
+          "bytes": 488599743,
+          "sha256": "b5461b9ab497083c9416d1ae75459873fbee6ebdce19b2e70db13d0ecc6c2709",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00058-of-00171.parquet",
+          "bytes": 488843664,
+          "sha256": "0d0f0bb59bfbec16ab22ea202f40aac0741fb70c4d8ae38cb72983ed11b7e4a9",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00059-of-00171.parquet",
+          "bytes": 485726548,
+          "sha256": "0a38b7ad37da6c63a766c9559f2e7dab5cfc2507af2c9cc9c54400e17c9591e4",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00060-of-00171.parquet",
+          "bytes": 489077260,
+          "sha256": "facf1e4c42468df1e389c8a7d78d6a2d5d4e81bf7d853ccea82b7f1a0630e263",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00061-of-00171.parquet",
+          "bytes": 488703994,
+          "sha256": "2590c56b53d46901c7e0a9e8f768f3297a07aacb6a7737950be28464039cd508",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00062-of-00171.parquet",
+          "bytes": 490140352,
+          "sha256": "458977062253f238796ee08cce84cca1a6c8ba0b9aae6b4e948458f1587bd53e",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00063-of-00171.parquet",
+          "bytes": 489373691,
+          "sha256": "28f6a09fb94737dcd3005c9a225000c467f837eb5bf60d9a188c50fa7356223b",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00064-of-00171.parquet",
+          "bytes": 489187342,
+          "sha256": "f25cc0c707add1ab23d215b571df38e3e8430d3dbb8121e89db1a6bb4d4c36ed",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00065-of-00171.parquet",
+          "bytes": 490575635,
+          "sha256": "0823eb31084d147c3599973c7ff660e9c37ca0229bf1b025dec08e8700fbe1d7",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00066-of-00171.parquet",
+          "bytes": 489014715,
+          "sha256": "fc2918aedd2d42ab70a0b8fd6c1a00ec848aa11c92309cb97de6ede32d0956d0",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00067-of-00171.parquet",
+          "bytes": 488752488,
+          "sha256": "b866656cfe729e85487ef168889e24118b06140f68fd8dd0d6adf8aa2ad33afe",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00068-of-00171.parquet",
+          "bytes": 490868122,
+          "sha256": "cdccfc7b85c7d6da5c404021f8eed400d427d3a9f26f9e74b04d9ae6b4ed6dc1",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00069-of-00171.parquet",
+          "bytes": 489169467,
+          "sha256": "33652499694c549fb2bf244d2efb0886b70aa0f4ee2c79a7868f033fffc8b78e",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00070-of-00171.parquet",
+          "bytes": 490180992,
+          "sha256": "77aa6df5be48730c8603f8d5d28267efd3640dcf2f95438d07b6199ab28a2b52",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00071-of-00171.parquet",
+          "bytes": 489458928,
+          "sha256": "d9bc2e8222bbcd374a2cfb70abfcddc6e8bf567b292f68ac352df7e7ed3ea87b",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00072-of-00171.parquet",
+          "bytes": 487991644,
+          "sha256": "96719694007a1e27adba5777a2f01c45f70c2279efcced31e661f354fc5a9deb",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00073-of-00171.parquet",
+          "bytes": 490844276,
+          "sha256": "3d74b3f88cc44c6e4779f51714c7e108d0ad71a3e92080ce2f9a43cf997211d4",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00074-of-00171.parquet",
+          "bytes": 488542273,
+          "sha256": "3ea9f2a7970e4d18c9494cc78de28b1266f79f3bc670a44d220fa79018502951",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00075-of-00171.parquet",
+          "bytes": 491248153,
+          "sha256": "d47c4240016f91cd06752dcd43ae3f9e348e302cdf9e1c3492dc8084de156f59",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00076-of-00171.parquet",
+          "bytes": 489407275,
+          "sha256": "7183c66c792ac936bb4441335e1774bc226b99199fdd0f7630c32c02b63f764a",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00077-of-00171.parquet",
+          "bytes": 489550619,
+          "sha256": "2ccbbb8b913133b97cd38bde3d1989683cbd7b4173f553219c70f943ea5f82a8",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00078-of-00171.parquet",
+          "bytes": 485990329,
+          "sha256": "cfc65db037f489d82e1583b7acd8a7c334f93e1d23e3c41f0d0ddaf19a756e72",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00079-of-00171.parquet",
+          "bytes": 492591630,
+          "sha256": "af15d66b80d156bdabeb8ad5b4161b911a59d9aba5706589be02922814545be3",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00080-of-00171.parquet",
+          "bytes": 488879010,
+          "sha256": "a6997354d382a75c94f4e424bf9461f5f4aca146fc18ff80d009b123fc3de1d0",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00081-of-00171.parquet",
+          "bytes": 489176650,
+          "sha256": "cd98e5a7c8e96f06e070c823ba99f26deb02b39116221fedb2c881eccdd4bcb2",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00082-of-00171.parquet",
+          "bytes": 488756809,
+          "sha256": "f67fb57e46e4f33df59ba1eb174b0baa17468fd118ff71781a86a4f032f3b7b4",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00083-of-00171.parquet",
+          "bytes": 487455156,
+          "sha256": "8f5a75cb6d798aa7258ec0e6a6651a42dd6f92e41340931f15e89c2e99230c4f",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00084-of-00171.parquet",
+          "bytes": 489478071,
+          "sha256": "c46a05ac56f84183a7fa29bd9a134a54fbbf6cf6d8b3cae95c6fec17d092ce28",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00085-of-00171.parquet",
+          "bytes": 489210180,
+          "sha256": "7e3a853f9011c6b8e6fde96e3b05d0acb636802ae7229f7bcf3d3a4b71adba7a",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00086-of-00171.parquet",
+          "bytes": 489994181,
+          "sha256": "f6eede500bf4a65dec30dddf55fb27c61ab94860f8c97660b11d81200734beeb",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00087-of-00171.parquet",
+          "bytes": 492694237,
+          "sha256": "c31f6bcdd55e19aa97081feb290a0d5bbd3a4d986eada4fcc68797b55ca0017b",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00088-of-00171.parquet",
+          "bytes": 490991747,
+          "sha256": "424f9a14ea839a7b568185b09f3aa06f0805307cb23eb80116ccbccb8cb777db",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00089-of-00171.parquet",
+          "bytes": 490247543,
+          "sha256": "a59c6af0fd2b51968146098acbdf2a0b9504f3afee003590e342eaaeb44e9241",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00090-of-00171.parquet",
+          "bytes": 489231182,
+          "sha256": "0e3c171b34a3cc00cfb72457a61629321e7f0e7a3ce0c8b6dc749640444c09cc",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00091-of-00171.parquet",
+          "bytes": 489651980,
+          "sha256": "01f75bfb236c653206315e598d3e67a871b8f3b5b61dc13feaa19df17961f1cf",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00092-of-00171.parquet",
+          "bytes": 489960057,
+          "sha256": "990955725ed291d978458efb1918c11d7c5491dee293ece476236eae0ffc7602",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00093-of-00171.parquet",
+          "bytes": 487957893,
+          "sha256": "9d83ea7a75eadf977961634b5737353f989331261c772f44781c2a5c6dee360f",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00094-of-00171.parquet",
+          "bytes": 486338673,
+          "sha256": "d32f376913f337651c309f5fe3c0ffa0e7bac95ba98e9605db77a0c96a1a9a6d",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00095-of-00171.parquet",
+          "bytes": 489774656,
+          "sha256": "e3be5f392622b127c838f30bc121e22dc66a0e9da91c187d5594377ee420670d",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00096-of-00171.parquet",
+          "bytes": 488366365,
+          "sha256": "2b21de526cfe580ed4e2b73c6daa668dea43fff6fc0106add960ee3f00635c1d",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00097-of-00171.parquet",
+          "bytes": 486851936,
+          "sha256": "0c55a0b37aee8866cb31502a16e396122a918a0367354ebf48d451f8664e004b",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00098-of-00171.parquet",
+          "bytes": 486957834,
+          "sha256": "6d392356b048d247c6ffe479a31152653c57a53b3bc9012a61b84c3f96371bc9",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00099-of-00171.parquet",
+          "bytes": 488444673,
+          "sha256": "4748cbfb21e3f80b1190b5fece9826fb82e2371176289d9249286c1afd2ce762",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00100-of-00171.parquet",
+          "bytes": 485801271,
+          "sha256": "91825204fbef66e6a4817d0cfd1d632a21312d847f0d69d4c99ab15f3f2ca45b",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00101-of-00171.parquet",
+          "bytes": 488580070,
+          "sha256": "1a309e98e25a3b27bcb2361a001ffd9f17fdae370330e98a830b27f1caad41d8",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00102-of-00171.parquet",
+          "bytes": 488321333,
+          "sha256": "791e3231885f95f27ee855909249d54eb0d1db00644c40997ef7368740a9f555",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00103-of-00171.parquet",
+          "bytes": 486178896,
+          "sha256": "54c3d4ed40514a3ad96b23de8f3ad787374c146db25023ebc6fee3fc44bd8cc8",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00104-of-00171.parquet",
+          "bytes": 487904320,
+          "sha256": "8d90cef1cdd0a346cd5d17a7f27647118b2ec98f5322f00910ad14de648b49f5",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00105-of-00171.parquet",
+          "bytes": 488925822,
+          "sha256": "355f5b1b4eea401a68d8bd380fda9bbaba47b190d8f5b7fc6398ee9219697e83",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00106-of-00171.parquet",
+          "bytes": 489408475,
+          "sha256": "1ec0a1cfcb27b266ceb681ae4f0dc60d92c9e86954ec0d54e2df424b4a7c00ba",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00107-of-00171.parquet",
+          "bytes": 491266445,
+          "sha256": "2d3f63230977080b74826f0e14a89f4752ff92101667d54cd2e120e2c80b939f",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00108-of-00171.parquet",
+          "bytes": 488628325,
+          "sha256": "048f045765a3a0610a4c5ce4eceff435ed6cf0b27e5fa06ffe01503886ed34fa",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00109-of-00171.parquet",
+          "bytes": 491078913,
+          "sha256": "1968ac73ba032eaaaf7ff2c85c2e5da75699b4f6e6c3f70bbd5a720245f518e8",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00110-of-00171.parquet",
+          "bytes": 491737264,
+          "sha256": "4074330ac2fffdc644ab2a83663cff94aa9abf031034f1ef104d1afc3b0db58d",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00111-of-00171.parquet",
+          "bytes": 490841465,
+          "sha256": "5fbd531eb39ac29abb830f70ae3adb6771be4947dbf8dec18ee26a2202ca96a4",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00112-of-00171.parquet",
+          "bytes": 490497890,
+          "sha256": "b0b7fa5cefa353529bc2017047eec050635a54b3b8b02c611fee967f82f450bc",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00113-of-00171.parquet",
+          "bytes": 488633608,
+          "sha256": "1dc8a6aa06ac60a4264de4e78c9d17bf0f44b60b92909768e7f7e54fda568cba",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00114-of-00171.parquet",
+          "bytes": 492651077,
+          "sha256": "34943ed388ba7d3309404e8256ce052429ef1155343c13d493d1de4e93f1532e",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00115-of-00171.parquet",
+          "bytes": 489179211,
+          "sha256": "f2914ccb1efdab73f420c359d270003064ad0825b2f0022eef8644ff27a17036",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00116-of-00171.parquet",
+          "bytes": 488504599,
+          "sha256": "cc331302906555d9759142cc69894aeab40fbbd86f020a98fe4d2ea747d700b8",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00117-of-00171.parquet",
+          "bytes": 491050111,
+          "sha256": "ac3aa51acb91305ce04e03f4fe2244b39b603ad3a217e74c34ea30579743c545",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00118-of-00171.parquet",
+          "bytes": 492524275,
+          "sha256": "e75ba642785977ec31aab579003e0a8d6e5dd5a86598c9630cc080c874737865",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00119-of-00171.parquet",
+          "bytes": 492065707,
+          "sha256": "7aba24f458c3d6f330627c85fd398f0cb76ad2796c10ae6bef947c9b8a29906f",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00120-of-00171.parquet",
+          "bytes": 490386208,
+          "sha256": "c641c2ee98f9a31f73a175cd8c6ac89b3240cd54adb0798b07d8313d30490d19",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00121-of-00171.parquet",
+          "bytes": 489356470,
+          "sha256": "5acef5412d6a6d2e116e807138bec69d93dde01ca825762c7ca97b0f498c2a64",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00122-of-00171.parquet",
+          "bytes": 490394707,
+          "sha256": "4de0a7313ab05414ed243f3f52b759d3e03343e5954a7ce851eb88b815599240",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00123-of-00171.parquet",
+          "bytes": 488778704,
+          "sha256": "db183ca4b92a85b74cce44ed2c7943d01dab9deeafc91c1ebba91eb3aebb50ff",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00124-of-00171.parquet",
+          "bytes": 487438799,
+          "sha256": "68fbc5f164002b616ef2a1ee60468e131b395bdb1fabce1f94214c255086e48e",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00125-of-00171.parquet",
+          "bytes": 488097190,
+          "sha256": "2fada9e5e18618c8e50603dad137ef63fc198c71b1557f97c5a995ce43988e54",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00126-of-00171.parquet",
+          "bytes": 491360336,
+          "sha256": "8b0d31ab0b15793ccaa1fb5b1402c6c54f79fc71b15b8577ed669ca18c329982",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00127-of-00171.parquet",
+          "bytes": 492596879,
+          "sha256": "03d80a8250822ff1449716d3bd8f0817b2b7b8730eb24d8616c3225b67374e4f",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00128-of-00171.parquet",
+          "bytes": 489329946,
+          "sha256": "ffff3c85a8fd3c5b4d4d727e6653081ee9ace86b270c332805083299fc2b66d2",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00129-of-00171.parquet",
+          "bytes": 487979370,
+          "sha256": "a1c0b56074d51813ff519ddeecdbb4943591e8374ecf259360869abadc4039e9",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00130-of-00171.parquet",
+          "bytes": 487491412,
+          "sha256": "80fa0d974df81f3f41767f4576cac05edd43aef615cd3c5738c245fcc5e9659a",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00131-of-00171.parquet",
+          "bytes": 487138187,
+          "sha256": "8af8f549125c101cbc7dc6321e10cfd99a9dae749f5716a7d9117d10ecffd305",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00132-of-00171.parquet",
+          "bytes": 485168334,
+          "sha256": "cf21bab84d57c83128284a6f9a90de3e61276ca5851f85ee920cd61b1fb850c5",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00133-of-00171.parquet",
+          "bytes": 486700820,
+          "sha256": "d8ec38072f646d2c36aba83b33f7b362cb09e57c86c146bf7baae8620a97e2d3",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00134-of-00171.parquet",
+          "bytes": 487929884,
+          "sha256": "aa68137fff93cfa08e48bf2a5dad27a0f5025dd1c418740d36a50c877c809c5f",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00135-of-00171.parquet",
+          "bytes": 487316671,
+          "sha256": "d00cc88504e0a9080f59817424384733f2ab6dc4b2918ec85688738ddd4199bb",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00136-of-00171.parquet",
+          "bytes": 487977449,
+          "sha256": "ec4ab459e6860730257f67f0fbeb4d373d7dfb16bf00bf1483a0da8bb91a804d",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00137-of-00171.parquet",
+          "bytes": 486832807,
+          "sha256": "48ec6d93f68dd13c595693e350aca93bc4be8fad098ef88e3e96a14da9f5f2c8",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00138-of-00171.parquet",
+          "bytes": 490437289,
+          "sha256": "880d90b5206523aa44be0e574d56b07e59bc75ec19f766cec9bfb1d020735c84",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00139-of-00171.parquet",
+          "bytes": 487986292,
+          "sha256": "4b4dfbf766b2f9ad020da2b25c61f014c939a853a5d14f585a5af329fb301c2b",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00140-of-00171.parquet",
+          "bytes": 490520928,
+          "sha256": "245aa474f6df8b905ceb35be3a8eedd53db5f9e45a2749b02736ca78ea5de4b5",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00141-of-00171.parquet",
+          "bytes": 488238309,
+          "sha256": "b799b684563f61769148e7e1f6cc01ffa582c43728699939c02d7a44426ccbc9",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00142-of-00171.parquet",
+          "bytes": 490036950,
+          "sha256": "031c316db0ea10f07acbbea1914b505d11954a879ae7fee486896def0ff71dbd",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00143-of-00171.parquet",
+          "bytes": 488493345,
+          "sha256": "ac95f81454cda80b89c829a883e975d473e16d5d571ce3fb84152d3d5e753c73",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00144-of-00171.parquet",
+          "bytes": 488499081,
+          "sha256": "74f7c6b77c66b746b2fa603834fb0e56ef747c1c2b80d755615163d63af118e2",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00145-of-00171.parquet",
+          "bytes": 489522495,
+          "sha256": "c7a65818e9743002afae1cefd4d05a129d438f9215b8c6f4b0e7f9a8e49af29e",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00146-of-00171.parquet",
+          "bytes": 488414763,
+          "sha256": "093a39252382f6d8fd1e1e6a304b4c475306b5670e54043de04e46620d70a646",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00147-of-00171.parquet",
+          "bytes": 489993057,
+          "sha256": "d969cf6cfd9b6c9379ee625878f2630b0ba92d173592fb6cdb453dc25c3e1551",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00148-of-00171.parquet",
+          "bytes": 489891091,
+          "sha256": "72b4af16f4fda7d9162f7f1ea5aaef911b22742011689895ca9f9060c1fcad20",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00149-of-00171.parquet",
+          "bytes": 490412482,
+          "sha256": "00e50b9c482a7d42d0fcc846a834b97a2462592a2da500abf63aded74c7effd0",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00150-of-00171.parquet",
+          "bytes": 487670028,
+          "sha256": "f86be40c6ee71f440d5109c13dae6e9079050ae7c2560d21b39d07ff2a164098",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00151-of-00171.parquet",
+          "bytes": 486986505,
+          "sha256": "6af06e9ad5e52cdcb36e017e9601d4e284f4598acb3430126f89feac257693c2",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00152-of-00171.parquet",
+          "bytes": 490510853,
+          "sha256": "610348901030042cbb790e90009f6c6fcd1372840194b31e9a18f85c734899b2",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00153-of-00171.parquet",
+          "bytes": 487649181,
+          "sha256": "5cc8f83fe72c33b69b43d2c818135ab241605b56823a45ef9826a6f1da830ff1",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00154-of-00171.parquet",
+          "bytes": 488406857,
+          "sha256": "4147d4892ca68f869639ee6dc6e8227d9c3908d8802caab17f5bafd6fe0d636e",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00155-of-00171.parquet",
+          "bytes": 489979539,
+          "sha256": "bb14bde825ef7e651fb7de44cceaf157b576e11cbf01a1d7d7a53ebb49eafee6",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00156-of-00171.parquet",
+          "bytes": 489551326,
+          "sha256": "6daa7040fd88668fa249127f7256662f4608b7a8917962fd6b238cf6f8d49af1",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00157-of-00171.parquet",
+          "bytes": 485751350,
+          "sha256": "588e19da0568fc93c37ac770330d8ea0350a57669f51ccc580a7c34c62e90ffa",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00158-of-00171.parquet",
+          "bytes": 488209727,
+          "sha256": "9fd1571c9b88aaa724f43fb2617737c641068085c0b99f25e0c8b0677122b4c8",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00159-of-00171.parquet",
+          "bytes": 488201842,
+          "sha256": "238b64935f17421cf8228ce56cb5d033b982b3b5f7b3667362eac574fdc02654",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00160-of-00171.parquet",
+          "bytes": 489219620,
+          "sha256": "11f6f0916bfeb4e349ca44fbdb4acc48124e22638e192342fa67ed91b7306f46",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00161-of-00171.parquet",
+          "bytes": 487265711,
+          "sha256": "ce173a92d0e8cca24ed9a595bdec9d43ce626c98f9d2f6febd7f507ec6204df7",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00162-of-00171.parquet",
+          "bytes": 489180691,
+          "sha256": "3dda9995ee03162cb48764e3ec20f352893f91104ddcc7972c0112b7759eef23",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00163-of-00171.parquet",
+          "bytes": 488189585,
+          "sha256": "bd6afce26670a166b6796b4b9a7398ea3e6269a0f2e7725d446b292eb775ec78",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00164-of-00171.parquet",
+          "bytes": 485911541,
+          "sha256": "793265f606e941b41b894383fe63993bcbd1a3666c6ba4c6a2aa00421f515901",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00165-of-00171.parquet",
+          "bytes": 486549515,
+          "sha256": "5e2d557280afc7918b7edcc89a99f2e10fce0588a54c2e32839f0a42c094b125",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00166-of-00171.parquet",
+          "bytes": 487101324,
+          "sha256": "91d3f46f5e966307e805bd90018cd94beffcd59c923e2d8d3100374b4bd1308b",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00167-of-00171.parquet",
+          "bytes": 487953087,
+          "sha256": "51a65cf776699595e4ab16e68622d9c44090dfaf2a40440d2565464ac196bb1a",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00168-of-00171.parquet",
+          "bytes": 487956299,
+          "sha256": "930ce5760999282c1023bbe955d39ddd321e86d513ca4240db50a05af6586308",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00169-of-00171.parquet",
+          "bytes": 489910465,
+          "sha256": "3778e7059e91d6fa9eabdf2a7e6820bdbeea19848557e7e3c4e6f09c745edd2d",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "ASR-PART3-Train/train-00170-of-00171.parquet",
+          "bytes": 487326580,
+          "sha256": "d50497e82282ac93546cafb48560f713ee2ababa397e4da5b9bc0395500a096b",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "README.md",
+          "bytes": 16228,
+          "sha256": null,
+          "git_blob_sha1": "978e9bb617ea6b01f0e4a592b82d5ff47ae9a6be"
+        }
+      ]
+    },
+    {
+      "repo_type": "dataset",
+      "repo_id": "mjwong/SASRBench-v1",
+      "revision": "175811c37cfb2d1893f304d62b9c0249bbb4b2f6",
+      "destination": ".arena-private/raw/sasrbench",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 2461,
+          "sha256": null,
+          "git_blob_sha1": "1ef325f1b111266a6b26e0196871bd78baa8c2f3"
+        },
+        {
+          "path": "README.md",
+          "bytes": 2618,
+          "sha256": null,
+          "git_blob_sha1": "b2022b2241aaba534bfdc10b6ba4e4ddb49fba7c"
+        },
+        {
+          "path": "data/test-00000-of-00004.parquet",
+          "bytes": 400893840,
+          "sha256": "fb5c5af3aa248450769e2626cd4a35fa1979fc7be9e25e96e892718e3a21a3e6",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "data/test-00001-of-00004.parquet",
+          "bytes": 423918561,
+          "sha256": "61ff87fcd464cc76a552e9f3f100b083ba6d4367ceaaf167e1ae126359a18fdb",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "data/test-00002-of-00004.parquet",
+          "bytes": 409127184,
+          "sha256": "4b600f43766e14b134504796fe114b4a6f4b45d16137117e10fd03576683cb7a",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "data/test-00003-of-00004.parquet",
+          "bytes": 384445543,
+          "sha256": "af16077070f2bce50268426b92f3f9bc8517a3c7a31c8089c5a1e92a47e450d7",
+          "git_blob_sha1": null
+        }
+      ]
+    }
+  ]
+}

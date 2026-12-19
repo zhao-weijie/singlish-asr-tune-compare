@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "repo_type": "model",
+  "repo_id": "Qwen/Qwen3-ASR-0.6B-hf",
+  "revision": "7f1569a48a89f3e3f4dc3a5c9d28bddd903bc76c",
+  "destination": "artifacts/models/qwen3-asr-0.6b-hf",
+  "role": "frozen_inference_reference",
+  "expected_bytes": 1576381331,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 1570,
+      "sha256": null,
+      "git_blob_sha1": "52373fe24473b1aa44333d318f578ae6bf04b49b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 16538,
+      "sha256": null,
+      "git_blob_sha1": "6bd0dfad309578014c4f1c669c23e5a3fdb4e849"
+    },
+    {
+      "path": "chat_template.jinja",
+      "bytes": 1434,
+      "sha256": null,
+      "git_blob_sha1": "491fff331513a97316daf53591c7b9b9da53ef8c"
+    },
+    {
+      "path": "config.json",
+      "bytes": 2398,
+      "sha256": null,
+      "git_blob_sha1": "3b4221f651b59ec21f545e5852b4d6cb23420b09"
+    },
+    {
+      "path": "generation_config.json",
+      "bytes": 165,
+      "sha256": null,
+      "git_blob_sha1": "3ed98c80087572bad932a83279c5602e58bbfc5c"
+    },
+    {
+      "path": "model.safetensors",
+      "bytes": 1564928088,
+      "sha256": "d3f212dd20abecd315d830bc54ae3865e56ebfc3276484e57b771288ba27fd35",
+      "git_blob_sha1": null
+    },
+    {
+      "path": "processor_config.json",
+      "bytes": 487,
+      "sha256": null,
+      "git_blob_sha1": "a07dff48032bed341260501d6688036c6fd7f3ef"
+    },
+    {
+      "path": "tokenizer.json",
+      "bytes": 11429653,
+      "sha256": "fe1fad59be22a41ee293363fcf95fdedbc7c93f3b49270b1d2e18bd1399a7a05",
+      "git_blob_sha1": null
+    },
+    {
+      "path": "tokenizer_config.json",
+      "bytes": 998,
+      "sha256": null,
+      "git_blob_sha1": "aa62b6c06ab8a704dc0895420fb1d2515954a49c"
+    }
+  ],
+  "runtime": {
+    "transformers": ">=5.13.0",
+    "model_class": "AutoModelForMultimodalLM / Qwen3ASRForConditionalGeneration",
+    "processor_class": "AutoProcessor",
+    "remote_code_required": false,
+    "source": "https://huggingface.co/Qwen/Qwen3-ASR-0.6B-hf/blob/7f1569a48a89f3e3f4dc3a5c9d28bddd903bc76c/README.md",
+    "note": "Acquisition only. GPU/PyTorch runtime must be provided separately; no inference has been run."
+  }
+}

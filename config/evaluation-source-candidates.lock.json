@@ -1,0 +1,40 @@
+{
+  "repo_id": "MERaLiON/Multitask-National-Speech-Corpus-v1",
+  "revision": "d169debbce4a2dc07f7293360d3eed33c06793b9",
+  "subsets": [
+    {
+      "subset": "ASR-PART3-Test",
+      "full_audio_bytes": 869839634,
+      "files": [
+        {
+          "path": "ASR-PART3-Test/train-00000-of-00002.parquet",
+          "bytes": 435340367,
+          "sha256": "032759edd78eab4c19107bdc7c520d264573f39808fa27944131e975f2b920f3"
+        },
+        {
+          "path": "ASR-PART3-Test/train-00001-of-00002.parquet",
+          "bytes": 434499267,
+          "sha256": "c099bcafb58257273c02e5ecfcfcef9a87d50b8c5ede58e3bbcca55b317af429"
+        }
+      ],
+      "download_policy": "transcripts first; only selected audio after curation"
+    },
+    {
+      "subset": "ASR-PART4-Test",
+      "full_audio_bytes": 840073363,
+      "files": [
+        {
+          "path": "ASR-PART4-Test/train-00000-of-00002.parquet",
+          "bytes": 417189868,
+          "sha256": "eda8a157eccd0a0c49a4dc938d94cd8ae6d6f8899c2b67e876ad1a59df3b4502"
+        },
+        {
+          "path": "ASR-PART4-Test/train-00001-of-00002.parquet",
+          "bytes": 422883495,
+          "sha256": "9ed06b48d81a65c157ba867d81fa73b58c59d9907f0443ef708d54252e1a1699"
+        }
+      ],
+      "download_policy": "transcripts first; only selected audio after curation"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Target: CPython 3.11, Linux x86_64, glibc >=2.28. No NeMo/vLLM/full CUDA toolkit.
+torch==2.14.1+cu126
+transformers==5.27.1
+peft==0.22.0
+accelerate==1.16.0
+datasets==5.2.0
+soundfile==0.14.0
+scipy==1.16.3
+numpy==2.3.5
+librosa==0.11.0
+jiwer==4.0.0
+sentencepiece==0.2.1
+protobuf>=5

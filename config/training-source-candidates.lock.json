@@ -1,0 +1,95 @@
+{
+  "repo_id": "MERaLiON/Multitask-National-Speech-Corpus-v1",
+  "revision": "d169debbce4a2dc07f7293360d3eed33c06793b9",
+  "subset": "ASR-PART4-Train",
+  "shards": 17,
+  "full_audio_bytes": 8080765859,
+  "files": [
+    {
+      "path": "ASR-PART4-Train/train-00000-of-00017.parquet",
+      "bytes": 474679335,
+      "sha256": "b1effd66f0acc3479bd75eae10fd82589457d752f9184d514df6673eae211fc6"
+    },
+    {
+      "path": "ASR-PART4-Train/train-00001-of-00017.parquet",
+      "bytes": 473686066,
+      "sha256": "4b9997f368d3f61d2427cfbf0f095dd2e32ab1ca26a86490074749451e3514f7"
+    },
+    {
+      "path": "ASR-PART4-Train/train-00002-of-00017.parquet",
+      "bytes": 477416878,
+      "sha256": "12c1c8d1f1885a35e4e341bb70c06e8b26c5cde56a14fecb5cafa003fda08196"
+    },
+    {
+      "path": "ASR-PART4-Train/train-00003-of-00017.parquet",
+      "bytes": 475386142,
+      "sha256": "b0fd18fafe5ef5641c6ea803b989b788001b10b57ad03c2910e82d342abf28bb"
+    },
+    {
+      "path": "ASR-PART4-Train/train-00004-of-00017.parquet",
+      "bytes": 475425762,
+      "sha256": "a0309278300a7a7ca47d8eb1b3072350d6e264e78e2b73b60e845532eb916ef3"
+    },
+    {
+      "path": "ASR-PART4-Train/train-00005-of-00017.parquet",
+      "bytes": 476240062,
+      "sha256": "0c3f91a303365c98f1a18a7a2a8c356c8c1632976b642a8154617723ca13d1f3"
+    },
+    {
+      "path": "ASR-PART4-Train/train-00006-of-00017.parquet",
+      "bytes": 478212364,
+      "sha256": "1899e936c19778ac9a7a71f72d1a338b71c5216d27de9ca33b9043b9706a4852"
+    },
+    {
+      "path": "ASR-PART4-Train/train-00007-of-00017.parquet",
+      "bytes": 474818291,
+      "sha256": "95430eb8c0a202271be2fd4b74b74a96a2239d97d8c24df10e4f09fb24ba6631"
+    },
+    {
+      "path": "ASR-PART4-Train/train-00008-of-00017.parquet",
+      "bytes": 471555435,
+      "sha256": "2b97dd0258c64e894b7cbbcbfd1a66dcaae9d6bc57b991ac3d24ae00779b5d45"
+    },
+    {
+      "path": "ASR-PART4-Train/train-00009-of-00017.parquet",
+      "bytes": 477896976,
+      "sha256": "7120d8409903a14989f1e364eeb881ca6f131fce994043363a3bb5a7cf88557c"
+    },
+    {
+      "path": "ASR-PART4-Train/train-00010-of-00017.parquet",
+      "bytes": 474280018,
+      "sha256": "84c879433fec24e8fb963fa0fefc96a7d0a6d1071ecbcbbbbdc0bb85ed9b6436"
+    },
+    {
+      "path": "ASR-PART4-Train/train-00011-of-00017.parquet",
+      "bytes": 475388262,
+      "sha256": "2587ce701cacb913611d49d1b7794e333b166b37023beff16d656b17e7c8e393"
+    },
+    {
+      "path": "ASR-PART4-Train/train-00012-of-00017.parquet",
+      "bytes": 473709250,
+      "sha256": "3a2f83c3d1f28a01f46868c920bf85d72b37729232bae7a8432d0bf1069a6446"
+    },
+    {
+      "path": "ASR-PART4-Train/train-00013-of-00017.parquet",
+      "bytes": 472745461,
+      "sha256": "0f94012f7427af2e298127153d128e564ee21b4ff84b4232d5b2afd0b74bc89d"
+    },
+    {
+      "path": "ASR-PART4-Train/train-00014-of-00017.parquet",
+      "bytes": 474156566,
+      "sha256": "2c878428a2f1d2548006d9be1cf00117916bb845eff06b3cae760f8b1cf56b03"
+    },
+    {
+      "path": "ASR-PART4-Train/train-00015-of-00017.parquet",
+      "bytes": 480326387,
+      "sha256": "7f8687dfca0dcd86f47e22f62f644e70614bc2147b4d6b6b2d7593e196151736"
+    },
+    {
+      "path": "ASR-PART4-Train/train-00016-of-00017.parquet",
+      "bytes": 474842604,
+      "sha256": "ea84f321f90fa64b459da3e0ea90a9a57fa9e6c94f5acffa07b2ac9ecf1950e7"
+    }
+  ],
+  "download_policy": "conditional training extension; curate text before selecting additional audio; no full corpus download queued"
+}
